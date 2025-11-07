@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banana-Bank</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="img/bananaBank.png" alt="Logo Banana Bank" class="logo" />
+      <h1>Banana-Bank</h1>
+    </div>
+  </nav>
+</header>
+
+
+  <main>
+    <!-- SECTION: Inicio de Sesión -->
+    <section id="inicioSesion">
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" required />
+
+        <label for="contrasena">Contraseña:</label>
+        <input type="password" id="contrasena" required />
+
+        <button type="submit">Ingresar</button>
+      </form>
+      <p>¿No tienes cuenta? <a href="#" id="mostrarRegistro">Regístrate aquí</a></p>
+    </section>
+
+    <!-- SECTION: Registro de Usuario -->
+    <section id="registro" class="oculto">
+      <h2>Registrar Usuario</h2>
+      <form id="formRegistro">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required />
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" required />
+
+        <label for="direccion">Dirección:</label>
+        <input type="text" id="direccion" required />
+
+        <label for="identificacion">Número de Identificación:</label>
+        <input type="text" id="identificacion" required />
+
+        <label for="usuarioNuevo">Usuario:</label>
+        <input type="text" id="usuarioNuevo" required />
+
+        <label for="contrasenaNueva">Contraseña:</label>
+        <input type="password" id="contrasenaNueva" required />
+
+        <label for="tipoCuenta">Tipo de Cuenta:</label>
+        <select id="tipoCuenta">
+          <option value="ahorros">Cuenta de Ahorros</option>
+          <option value="corriente">Cuenta Corriente</option>
+        </select>
+
+        <button type="submit">Registrar</button>
+      </form>
+      <p><a href="#" id="volverLogin">Volver al inicio</a></p>
+    </section>
+
+    <!-- SECTION: Transacciones -->
+    <section id="transacciones" class="oculto">
+      <h2 id="bienvenida">Bienvenido a Banco Dorado</h2>
+
+      <div class="botones-transacciones">
+        <button id="btnDepositar">Depositar</button>
+        <button id="btnRetirar">Retirar</button>
+        <button id="btnTransferir">Transferir</button>
+        <button id="btnConsultarSaldo">Consultar Saldo</button>
+        <button id="btnHistorial">Ver Historial</button>
+        <button id="btnPerfil">Modificar Perfil</button>
+        <button id="btnSalir">Salir</button>
+      </div>
+
+      <section id="resultado">
+        <p>Selecciona una operación para continuar.</p>
+      </section>
+    </section>
+
+        <!-- SECTION: Modificar Perfil -->
+    <section id="perfil" class="oculto">
+      <h2>Modificar Perfil</h2>
+      <form id="formPerfil">
+        <label for="perfilNombre">Nombre:</label>
+        <input type="text" id="perfilNombre" required />
+
+        <label for="perfilApellido">Apellido:</label>
+        <input type="text" id="perfilApellido" required />
+
+        <label for="perfilDireccion">Dirección:</label>
+        <input type="text" id="perfilDireccion" required />
+
+        <label for="perfilContrasena">Contraseña:</label>
+        <input type="password" id="perfilContrasena" required />
+
+        <button type="submit">Guardar Cambios</button>
+        <button type="button" id="volverTransacciones">⬅ Volver</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Banana-Bank | Proyecto Académico</p>
+  </footer>
+
+  <!-- Archivos JS -->
+  <script src="js/clases.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/historial.js"></script>
+  <script src="js/perfil.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+</body>
+</html>

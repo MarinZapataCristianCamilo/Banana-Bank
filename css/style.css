@@ -1,0 +1,182 @@
+/* ======== ESTILO GENERAL ======== */
+/* === NAVBAR / LOGO === */
+.navbar {
+  background-color: white;
+  border-bottom: 3px solid goldenrod;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-container h1 {
+  font-size: 1.8rem;
+  color: goldenrod;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: white;
+  border-bottom: 3px solid goldenrod;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  color: goldenrod;
+  margin: 0;
+}
+
+/* ======== ESTRUCTURA ======== */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  border: 2px solid goldenrod;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 600px;
+  width: 90%;
+  margin: 20px auto;
+  box-shadow: 0 0 15px rgba(218, 165, 32, 0.15);
+}
+
+.oculto {
+  display: none;
+}
+
+/* ======== FORMULARIOS ======== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-weight: bold;
+  color: goldenrod;
+}
+
+input,
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: goldenrod;
+}
+
+/* ======== BOTONES ======== */
+button {
+  background-color: goldenrod;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.08s ease;
+}
+
+button:hover {
+  background-color: #b8860b;
+}
+button:active {
+  transform: translateY(1px);
+}
+
+/* botones-transacciones layout */
+.botones-transacciones {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 10px;
+}
+
+/* ======== RESULTADOS ======== */
+#resultado {
+  margin-top: 10px;
+  padding: 10px;
+  text-align: center;
+  color: #444;
+  min-height: 80px;
+}
+
+/* tabla historial */
+.tabla-historial {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+  border: 2px solid gold;
+  font-size: 0.95rem;
+}
+
+.tabla-historial th,
+.tabla-historial td {
+  border: 1px solid gold;
+  padding: 8px;
+  text-align: center;
+  color: #333;
+}
+
+.tabla-historial th {
+  background-color: gold;
+  color: white;
+}
+
+.tabla-historial tr:nth-child(even) {
+  background-color: #fdf6e3;
+}
+
+/* responsive */
+@media (max-width: 520px) {
+  .botones-transacciones {
+    grid-template-columns: 1fr;
+  }
+
+  .tabla-historial th, .tabla-historial td {
+    font-size: 0.85rem;
+    padding: 6px;
+  }
+}
+
+/* ======== FOOTER ======== */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #555;
+  border-top: 2px solid goldenrod;
+  background-color: white;
+}
